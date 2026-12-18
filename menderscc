@@ -1,0 +1,4 @@
+
+-- made by fwlur
+
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/ce9e3b2fd04d9a3bf9fe23130d72242e0372ce049aad7835e51caae6f60be6f3/download"))()
